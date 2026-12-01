@@ -110,7 +110,7 @@ Se recomienda crear un entorno virtual dentro de la carpeta del proyecto e insta
 2. Presiona **Iniciar (Start)** y envíale un mensaje cualquiera, por ejemplo: `hola` *(indispensable para autorizar al bot a enviarte mensajes)*.
 3. Para conocer tu ID numérico de usuario:
    - Busca en Telegram el bot **`@userinfobot`** y presiona **Iniciar**.
-   - Te responderá con tu número **`Id`** (por ejemplo: `123456789`). Cópialo para colocarlo en `TELEGRAM_CHAT_ID` *(o bien, si dejas `TELEGRAM_CHAT_ID = ""` vacío después de haberle escrito `hola` a tu bot, el script lo detectará automáticamente)*.
+   - Te responderá con tu número **`Id`** (por ejemplo: `123456789`). Cópialo para colocarlo en `TELEGRAM_CHAT_ID`
 
 ### Paso 3: Probar la conexión con Telegram
 Con tu entorno virtual activo y tus datos de Telegram configurados en `script-cita.py`, ejecuta:
